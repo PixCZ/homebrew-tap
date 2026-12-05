@@ -2,7 +2,7 @@ class Bliq < Formula
   desc "Lightweight Metal-accelerated Quake-style drop-down terminal for macOS"
   homepage "https://github.com/PixCZ/bliq"
   url "https://github.com/PixCZ/bliq/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "09c20166cf200836aa2bd29cfa5b09c3174f7c8cf030236ed8b68306b4c0878d"
+  sha256 "1d5d24cc992598487533866798d4073098164cc3644fc52d48aa73efd55b9d41"
   license "GPL-3.0-or-later"
   head "https://github.com/PixCZ/bliq.git", branch: "main"
 
@@ -13,23 +13,23 @@ class Bliq < Formula
     system "cargo", "build", "--release", "--locked"
     system "scripts/bundle-app.sh",
            "--binary", "target/release/bliq",
-           "--out", prefix/"Bliq.app",
+           "--out", prefix/"bliq.app",
            "--version", version.to_s
-    bin.install_symlink prefix/"Bliq.app/Contents/MacOS/bliq"
+    bin.install_symlink prefix/"bliq.app/Contents/MacOS/bliq"
   end
 
   service do
-    run [opt_prefix/"Bliq.app/Contents/MacOS/bliq", "--hidden"]
-    keep_alive true
+    run [opt_prefix/"bliq.app/Contents/MacOS/bliq", "--hidden"]
+    keep_alive successful_exit: false
     process_type :interactive
   end
 
   def caveats
     <<~EOS
-      To add Bliq to /Applications and Spotlight (preserved across `brew upgrade`):
-        osascript -e 'tell application "Finder" to make alias file to POSIX file "#{opt_prefix}/Bliq.app" at POSIX file "/Applications"'
+      To add bliq to /Applications and Spotlight (preserved across `brew upgrade`):
+        osascript -e 'tell application "Finder" to make alias file to POSIX file "#{opt_prefix}/bliq.app" at POSIX file "/Applications"'
 
-      To start Bliq hidden in the background automatically at login:
+      To start bliq hidden in the background automatically at login:
         brew services start bliq
 
       For password-field / Secure Input support, open Settings (Cmd+,) -> Hotkey
@@ -39,7 +39,7 @@ class Bliq < Formula
 
   test do
     assert_match "bliq #{version}", shell_output("#{bin}/bliq --version")
-    assert_predicate prefix/"Bliq.app/Contents/Info.plist", :exist?
-    assert_predicate prefix/"Bliq.app/Contents/Resources/AppIcon.icns", :exist?
+    assert_predicate prefix/"bliq.app/Contents/Info.plist", :exist?
+    assert_predicate prefix/"bliq.app/Contents/Resources/AppIcon.icns", :exist?
   end
 end
