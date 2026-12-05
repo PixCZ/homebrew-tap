@@ -2,7 +2,7 @@ class Bliq < Formula
   desc "Lightweight Metal-accelerated Quake-style drop-down terminal for macOS"
   homepage "https://github.com/PixCZ/bliq"
   url "https://github.com/PixCZ/bliq/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1d5d24cc992598487533866798d4073098164cc3644fc52d48aa73efd55b9d41"
+  sha256 "d76162c0f098e1b542315b80c9bcf1c84528b5bb83f68169b689073410c76060"
   license "GPL-3.0-or-later"
   head "https://github.com/PixCZ/bliq.git", branch: "main"
 
