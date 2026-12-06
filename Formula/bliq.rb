@@ -1,14 +1,14 @@
 class Bliq < Formula
   desc "Lightweight Metal-accelerated Quake-style drop-down terminal for macOS"
   homepage "https://github.com/PixCZ/bliq"
-  url "https://github.com/PixCZ/bliq/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "82157f47bc59e4b416aad596301ba40ead59478a48d20c6a2e541251786b6bdc"
+  url "https://github.com/PixCZ/bliq/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "087cc270381ed41d85aa3c72b9bfdd0d078435e7f8abd61ba668d5eeddcd4976"
   license "GPL-3.0-or-later"
   head "https://github.com/PixCZ/bliq.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/PixCZ/bliq/releases/download/v0.1.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "9d2318160d1f85cf3c9041a3989bc38c58f1dd159565b929701afc6bde4c5011"
+    root_url "https://github.com/PixCZ/bliq/releases/download/v0.1.2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cb5bc0bc9341c7ab672cf64295fae49293365990e68f383269ac1cb6b9a2af74"
   end
 
   depends_on :macos
@@ -31,7 +31,7 @@ class Bliq < Formula
 
   def caveats
     <<~EOS
-      To add bliq to /Applications and Spotlight (preserved across `brew upgrade`):
+      To add bliq to /Applications and Spotlight (bliq repoints the alias after `brew upgrade`):
         osascript -e 'tell application "Finder" to make alias file to POSIX file "#{opt_prefix}/bliq.app" at POSIX file "/Applications"'
 
       To start bliq hidden in the background automatically at login:
