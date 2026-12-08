@@ -1,14 +1,14 @@
 class Bliq < Formula
   desc "Lightweight Metal-accelerated Quake-style drop-down terminal for macOS"
   homepage "https://github.com/PixCZ/bliq"
-  url "https://github.com/PixCZ/bliq/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "a58a9d380331631a7956f8bc7630d62c87db6932069c67cf1eeab41ffde568e9"
+  url "https://github.com/PixCZ/bliq/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "980938a5f482b4c346fed512261e18ee057eb44eea2e94314589670d7f5dc8b5"
   license "GPL-3.0-or-later"
   head "https://github.com/PixCZ/bliq.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/PixCZ/bliq/releases/download/v0.1.4"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "45598d8a24fd5b8d477ffee725c64fbb99d3d1dc9b96acc0de932b31aca0bcb3"
+    root_url "https://github.com/PixCZ/bliq/releases/download/v0.1.5"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "65021bae3ad318184ca4acbb7f864fbd0d7ab0d0db417cb17f07fc08744fa1ba"
   end
 
   depends_on :macos
