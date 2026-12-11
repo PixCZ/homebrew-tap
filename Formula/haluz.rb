@@ -1,14 +1,14 @@
 class Haluz < Formula
   desc "Stateless, sandboxed ripgrep + Tree-sitter type-aware MCP server"
   homepage "https://github.com/PixCZ/haluz"
-  url "https://github.com/PixCZ/haluz/archive/refs/tags/v0.2.9.tar.gz"
-  sha256 "20f9b92b6c999f4e2d7f7da804d41537ffadc2f7ef52c34deb1053af0ccab84d"
+  url "https://github.com/PixCZ/haluz/archive/refs/tags/v0.2.10.tar.gz"
+  sha256 "9ef366e36ab5809ab7fc0bc8eadafa2a09c0e458284f1b57d108a087cbc4219c"
   license "GPL-3.0-or-later"
   head "https://github.com/PixCZ/haluz.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/PixCZ/haluz/releases/download/v0.2.9"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "b2918155fb8897d1776facd3cad0898a962fce11b083f38e714061480816ad24"
+    root_url "https://github.com/PixCZ/haluz/releases/download/v0.2.10"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "da632e1bf515062fbd3fc3f4db00db4c7191fbff14fb4f6b21b9257e96162297"
   end
 
   depends_on "rust" => :build
